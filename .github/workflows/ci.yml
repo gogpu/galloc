@@ -95,7 +95,7 @@ jobs:
         with:
           go-version: stable
           cache: true
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Exact version (golangci-lint docs: "don't start to fail all builds at the same
           # time"). Bump in its own PR that fixes the new findings, and with each new Go
